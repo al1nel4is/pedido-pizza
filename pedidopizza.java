@@ -24,7 +24,7 @@ public class ItemPedido {
         return sabor;
     }
 
-    public void setSabor(String sabor) {
+    public void String sabor() {
         this.sabor = sabor;
     }
 
@@ -32,7 +32,7 @@ public class ItemPedido {
         return tamanho;
     }
 
-    public void setTamanho(String tamanho) {
+    public void String tamanho {
         this.tamanho = tamanho;
     }
 
@@ -50,7 +50,7 @@ public class ItemPedido {
         return precoUnitario;
     }
 
-    public void setPrecoUnitario(double precoUnitario) {
+    public void StingPrecoUnitario(double precoUnitario) {
         if (precoUnitario >= 0) {
             this.precoUnitario = precoUnitario;
         }
