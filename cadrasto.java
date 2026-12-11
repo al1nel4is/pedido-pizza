@@ -42,5 +42,6 @@ while True:
         nome_tam = input("Sigla do tamanho (ex: GG): ").strip().upper()
         preco = float(input("Preço base desse tamanho: R$ "))
         tamanhos[nome_tam] = preco
-        print(f"Tamanho '{nome_tam}' cadastrado com sucesso!")
+        print(f"Tamanho '{nome_tam}' cadastrado com sucesso!") 
+    }
 
